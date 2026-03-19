@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Maryanna 👋
 
-<!--
-**simaomc/simaomc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a postdoctoral researcher in genetics and molecular evolution, working with bulk and single-cell RNA-seq data.
 
-Here are some ideas to get you started:
+## 🔬 Research Interests
+- Gene expression regulation
+- Post-meiotic transcription
+- Drosophila spermatogenesis
+- scRNA-seq and snRNA-seq
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Tools & Skills
+- R (DESeq2, ComplexHeatmap)
+- Python (pandas, matplotlib)
+- RNA-seq analysis (bulk & scRNA-seq)
+
+## 🚀 Current Focus
+Understanding post-meiotic gene activation using combined bulk and single-cell approaches.
